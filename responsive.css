@@ -1,0 +1,20 @@
+/* ===== Mobile (≤576px) ===== */
+@media (max-width: 576px) {
+  .div_wrapper {
+   display: flex;
+   flex-direction: column;
+   gap: 50px;
+   align-items: center;
+
+        .line{
+          display: none;
+        }
+
+        .BMI_cal{
+          margin-bottom: 50px;
+        }
+  }
+}
+
+  
+

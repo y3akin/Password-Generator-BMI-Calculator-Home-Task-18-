@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Task_18</title>
+      <link rel="stylesheet" href="./styel.css" />
+      <link rel="stylesheet" href="./responsive.css" />
+   </head>
+   <body>
+      <div class="container">
+         <!-- ==== Random Password Generator ==== -->
+
+         <div class="div_wrapper">
+            <div class="random_password">
+               <h2>Random Password Generator</h2>
+               <input
+                  type="number"
+                  id="pass_length"
+                  min="6F"
+                  placeholder="Password Length" />
+               <input
+                  type="text"
+                  placeholder="PASSWORD"
+                  id="password"
+                  readonly />
+               <button id="generate">Generate</button>
+            </div>
+
+            <div class="line"></div>
+
+            <!-- ==== BMI Calculator ==== -->
+            <div class="BMI_cal">
+               <div class="bef_resl">
+                  <!-- before result  -->
+
+                  <div class="weg_hig_wrapper">
+                     <h2>BMI Calculator</h2>
+
+                     <input
+                        id="weight"
+                        class="bmi"
+                        type="number"
+                        min="1"
+                        step=".1"
+                        placeholder="Weight (kg)"
+                        required />
+                     <input
+                        id="height"
+                        class="bmi"
+                        type="number"
+                        min="30"
+                        step=".1"
+                        placeholder="Height (cm)"
+                        required />
+
+                     <button id="Calculate">Calculate</button>
+                  </div>
+               </div>
+
+               <div class="aft_resl">
+                  <!-- after result  -->
+                  <div class="result">
+                     <div class="resl_box">
+                        <h2 class="h2">Your BMI Is</h2>
+                        <div class="circle"><h2 id="result_value">0</h2></div>
+                        <p id="comment"></p>
+                     </div>
+
+                     <table class="chart">
+                        <thead>
+                           <tr>
+                              <th>BMI Range</th>
+                              <th>Status</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr>
+                              <td>&lt; 18.5</td>
+                              <td>Underweight</td>
+                           </tr>
+                           <tr>
+                              <td>18.5 – 24.9</td>
+                              <td>Normal weight</td>
+                           </tr>
+                           <tr>
+                              <td>25 – 29.9</td>
+                              <td>Overweight</td>
+                           </tr>
+                           <tr>
+                              <td>≥ 30</td>
+                              <td>Obesity</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <script src="./script.js"></script>
+   </body>
+</html>
